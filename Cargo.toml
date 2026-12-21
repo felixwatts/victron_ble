@@ -14,16 +14,16 @@ ctr = { version = "0.10.1", default-features = false }
 thiserror = { version = "2.0.21", default-features = false }
 num_enum = { version = "0.7.6", default-features = false }
 strum = { version = "0.28.0", default-features = false, features = ["derive"] }
-serde = { version = "1.0.229", optional = true, features = ["derive"]}
+serde = { version = "1.0.230", optional = true, features = ["derive"]}
 bitflags = { version = "2.13.2", default-features = false }
-tokio = { version =  "1.54.1", features = ["rt", "rt-multi-thread", "macros"], optional = true }
+tokio = { version =  "1.55.0", features = ["rt", "rt-multi-thread", "macros"], optional = true }
 tokio-stream = { version = "0.1.19", optional = true }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 bluer = { version = "0.17.4", features=["bluetoothd"], optional = true }
 
 [target.'cfg(target_os = "macos")'.dependencies]
-bluest = { version = "0.6.9", optional = true }
+bluest = { version = "0.7.0", optional = true }
 
 [dev-dependencies]
 hex = "0.4.3"
