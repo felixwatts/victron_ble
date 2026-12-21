@@ -1011,7 +1011,7 @@ dependencies = [
 
 [[package]]
 name = "victron_ble"
-version = "1.2.0"
+version = "1.2.1"
 dependencies = [
  "aes",
  "bitflags",

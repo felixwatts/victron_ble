@@ -1,3 +1,8 @@
+# 1.2.1
+
+- Chg: upgrade dependencies to latest: `serde` 1.0.230, `tokio` 1.55.0 and `bluest` 0.7.0 (macOS), plus transitive dependencies.
+- Chg: (macOS) adapt to `bluest` 0.7, where getting the default Bluetooth adapter now returns a `Result`; any failure is reported as `Error::BluetoothAdapterNotFound`.
+
 # 1.2.0
 
 - Chg: upgrade all dependencies to latest, including `aes` 0.9, `ctr` 0.10 and `strum` 0.28.
