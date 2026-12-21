@@ -13,7 +13,7 @@ pub(crate) async fn open_stream(
 ) -> Result<()> {
     let adapter = bluest::Adapter::default()
         .await
-        .ok_or(Error::BluetoothAdapterNotFound)?;
+        .map_err(|_| Error::BluetoothAdapterNotFound)?;
     adapter.wait_available().await?;
     let adapter_events_result = adapter.scan(&[]).await;
     let mut adapter_events = match adapter_events_result {
